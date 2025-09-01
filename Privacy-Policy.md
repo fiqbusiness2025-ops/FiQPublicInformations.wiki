@@ -31,3 +31,23 @@ FiQ is not responsible for the data handling practices of Gemini. We encourage y
 ## 3. Data Security
 
 We prioritize the security of your data by storing it locally on your device, which minimizes the risk of a server-side data breach. However, it's important to understand that no method of electronic storage or transmission over the Internet is 100% secure. While we strive to protect the information under our control, we cannot guarantee its absolute security.
+
+## 4. Data Control and Your Rights
+
+Since your data is stored on your device, you have full control over it. You can access, manage, edit, or delete all data you have entered directly within the App at any time.
+
+## 5. Children's Privacy
+
+The FiQ App is not intended for use by anyone under the age of 13. We do not knowingly collect personal data from children under 13. If you are a parent or guardian and become aware that your child has provided us with personal information through the feedback feature, please contact us so that we can take the necessary steps to remove that information from our records.
+
+## 6. Changes to This Privacy Policy
+
+We may update this Privacy Policy periodically. We will notify you of any changes by posting the new policy on this page and updating the "Last updated" date at the top. You are advised to review this policy periodically for any changes.
+
+## 7. Contact Us
+
+If you have any questions or concerns about this Privacy Policy, please feel free to contact us:
+
+By email: fiqbusiness2025@gmail.com
+
+On our community page: https://www.reddit.com/r/FiQFinancialPlanner/
