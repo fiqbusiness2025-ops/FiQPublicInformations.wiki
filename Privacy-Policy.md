@@ -1,48 +1,33 @@
-Privacy Policy
-FiQ
+# Privacy Policy for FiQ
 
-Last updated: August 19,2025
+Last updated: September 1, 2025
 
-Date: August 19,2025
-This Privacy Policy describes how FiQ (the "App") handles information. The App is provided by 
+This Privacy Policy describes the data handling practices for the FiQ mobile application (the "App"). The App is owned and operated by FiQ Financial Intelligence ("we," "us," or "our").
 
-YourCompanyName
- (the "Company," "we," "us," or "our").
+This policy explains how we manage information, including the limited circumstances under which certain data may be collected. By using the App, you agree to the collection and use of information in accordance with this policy.
 
-By using the App, you acknowledge and agree to the terms of this policy.
+## # 1. Information Handling and Limited Data Collection
 
-1. Information We Do Not Collect
+Our fundamental principle is to minimize the collection of user data. The core functionality of the FiQ App, including all financial and personal data you enter, is designed to be stored exclusively on your device. We do not collect, access, or store this data on our servers.
 
-The core functionality of the FiQ App is designed to operate without the collection of any personal or financial data from our users. All data entered into the App is stored exclusively on your device and is not transmitted to our servers.
+User-Submitted Feedback:
+When you choose to submit feedback, the following information is submitted to and stored in the Apple CloudKit Public Database:
 
-2. Data Handling
+A unique user ID to track the feedback.
 
-While we do not collect your data, the App provides an option for you to connect with your own Gemini account. When you choose to use this feature, the data required for a specific query is shared directly with your Gemini account and is processed in the chat on your device.
+Your feedback comments.
 
-We are not responsible for any data that a user chooses to share from the App with third parties or publicly.
+If you opt-in to receive a follow-up, your email address.
 
-3. Data Security
+Cloud Sync (User's iCloud):
+You have the option to enable cloud synchronization. If you choose this feature, your data is securely uploaded to your personal iCloud account. This data remains under your control and is not accessible by FiQ's developers, servers, or any third parties.
 
-The security of your data is a top priority, which is why we've designed the App to store all user data locally on your device. This approach significantly minimizes the risk of unauthorized access. However, please be aware that no method of electronic storage is 100% secure.
+## 2. Third-Party Services
 
-4. Your Rights
+The App provides an optional feature to connect with your personal Gemini account. When you use this feature, the data required for a specific query is shared directly with your Gemini account on your device.
 
-Even though we do not collect your data, you have the right to know how your information is handled. You can access and manage all data you've entered directly within the App on your device.
+FiQ is not responsible for the data handling practices of Gemini. We encourage you to review Gemini's privacy policy to understand how they collect, use, and handle your information. We are also not responsible for any data you choose to share from the App with other third-party services or publicly.
 
-If you have any questions, please contact us.
+## 3. Data Security
 
-5. Children's Privacy
-
-The FiQ App is not intended for use by anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13. If you are a parent or guardian and you are aware that your child has provided us with personal data, please contact us.
-
-6. Changes to This Privacy Policy
-
-We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page. We will also update the "Last updated" date at the top of this policy. You are advised to review this Privacy Policy periodically for any changes.
-
-7. Contact Us
-
-If you have any questions about this Privacy Policy, you can contact us:
-
-By email: fiqbusiness2025@gmail.com
-
-By visiting our community page: https://www.reddit.com/r/FiQFinancialPlanner/
+We prioritize the security of your data by storing it locally on your device, which minimizes the risk of a server-side data breach. However, it's important to understand that no method of electronic storage or transmission over the Internet is 100% secure. While we strive to protect the information under our control, we cannot guarantee its absolute security.
