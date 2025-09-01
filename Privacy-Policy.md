@@ -6,7 +6,7 @@ This Privacy Policy describes the data handling practices for the FiQ mobile app
 
 This policy explains how we manage information, including the limited circumstances under which certain data may be collected. By using the App, you agree to the collection and use of information in accordance with this policy.
 
-## # 1. Information Handling and Limited Data Collection
+## 1. Information Handling and Limited Data Collection
 
 Our fundamental principle is to minimize the collection of user data. The core functionality of the FiQ App, including all financial and personal data you enter, is designed to be stored exclusively on your device. We do not collect, access, or store this data on our servers.
 
