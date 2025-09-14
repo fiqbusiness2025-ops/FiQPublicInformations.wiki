@@ -11,7 +11,7 @@ This policy explains how we manage information, including the limited circumstan
 Our fundamental principle is to minimize the collection of user data. The core functionality of the FiQ App, including all financial and personal data you enter, is designed to be stored exclusively on your device. We do not collect, access, or store this data on our servers.
 
 User-Submitted Feedback:
-When you choose to submit feedback, the following information is submitted to and stored in the Apple CloudKit Public Database:
+When you choose to submit feedback, the following information is submitted to and stored in the Apple CloudKit Shared Database:
 
 A unique user ID to track the feedback.
 
@@ -30,7 +30,15 @@ FiQ is not responsible for the data handling practices of Gemini. We encourage y
 
 ## 3. Data Security
 
-We prioritize the security of your data by storing it locally on your device, which minimizes the risk of a server-side data breach. However, it's important to understand that no method of electronic storage or transmission over the Internet is 100% secure. While we strive to protect the information under our control, we cannot guarantee its absolute security.
+We prioritize your data's security by storing it locally on your device. This means we do not store your financial information on our servers, which gives you 100% assurance that your sensitive data cannot be compromised from our end through a server-side breach.
+
+For features that rely on third-party services, data security is managed by those providers:
+
+Gemini: If you opt to use Gemini, your data is protected by Google's robust security infrastructure.
+
+iCloud Sync: If you use iCloud for data synchronization, your information is protected by Apple's security protocols, based on your iCloud Protection settings.
+
+This approach ensures you retain control over your data while leveraging the security expertise of major technology providers for specific features.
 
 ## 4. Data Control and Your Rights
 
