@@ -1,6 +1,3 @@
-Here is the updated Privacy Policy with the new section added. I have placed the new section after "Third-Party Services" to clearly separate the disclaimer from the data handling practices.
-
-***
 
 # Privacy Policy for FiQ
 
