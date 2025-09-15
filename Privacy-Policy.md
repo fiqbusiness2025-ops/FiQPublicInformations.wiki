@@ -6,8 +6,7 @@ Here is the updated Privacy Policy with the new section added. I have placed the
 
 **Last updated:** September 1, 2025
 
-This Privacy Policy describes the data handling practices for the FiQ mobile application (the "App"), owned and operated by FiQ Financial Intelligence ("we," "us," or "our").
-
+This Privacy Policy describes the data handling practices for the FiQ mobile application (the "App").
 This policy explains how we manage information and outlines the limited circumstances under which certain data may be collected. By using the App, you agree to the collection and use of information in accordance with this policy.
 
 ---
