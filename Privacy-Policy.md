@@ -43,4 +43,4 @@ FiQ is provided "as is" without any warranties. The app is a tool for personal f
 If you have any questions or concerns about this Privacy Policy, please feel free to contact us:
 
 - **By email:** fiqbusiness2025@gmail.com
-- **On our community page:** [https://www.reddit.com/r/FiQFinancialPlanner/](https://www.reddit.com/r/FiQFinancialPlanner/)](https://github.com/fiqbusiness2025-ops/FiQPublicInformations/wiki/Privacy-Policy)
+- **On our community page:** [https://www.reddit.com/r/FiQFinancialPlanner/](https://www.reddit.com/r/FiQFinancialPlanner/)]
